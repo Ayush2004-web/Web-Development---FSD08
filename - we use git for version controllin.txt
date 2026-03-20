@@ -1,0 +1,7 @@
+-> we use git for version controlling .
+-> Don't use short forms of variables in web dev , write proper and full sense-able names of variables .use camel case , pascal case , snake case , kebab case for writing variables .
+->  Code Explanations :-
+1 . Which version of HTML you use or your pc used . 
+2.  decides page languages .
+3. meta means your variables address , how many times its updated , changed etc...
+Tags and Attribute and Element .
